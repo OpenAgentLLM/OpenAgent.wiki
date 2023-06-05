@@ -1,5 +1,3 @@
-# Welcome to OpenAgent
-
 Hello and welcome to the OpenAgent project's GitHub wiki home page! OpenAgent is a new open-source initiative aimed at elevating the potential of Large Language Models (LLMs) to function as effective and efficient autonomous agents. Our project is dedicated to fine-tuning existing LLMs, with a focus on their commercial usability, performance, and adaptability in agent-based applications.
 
 The OpenAgent project serves as a hub for researchers, developers, and enthusiasts who are interested in leveraging the power of LLMs for creating intelligent, versatile, and responsive autonomous agents. The project is centered around the principles of collaborative development, open source values, and continuous improvement.
